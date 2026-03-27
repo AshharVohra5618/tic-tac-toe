@@ -1,0 +1,22 @@
+body{
+    background: linear-gradient(185deg,rgba(0, 0, 255, 1) 51%, rgba(191, 150, 156, 1) 50%, rgba(252, 70, 107, 1) 49%);
+    height: 100vh;
+}
+
+.box{
+    height: 70px;
+    width: 70px;
+    border: 2px solid hwb(56 3% 3%);
+    font-size: 60px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    display: grid;
+    place-content: center;
+    
+    
+}
+
+.box:hover{
+    background-color: burlywood;
+}
